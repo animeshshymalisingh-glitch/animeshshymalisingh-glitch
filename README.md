@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Animesh Shymali Singh 👋
 
-<!--
-**animeshshymalisingh-glitch/animeshshymalisingh-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| | |
+|---|---|
+| 🎓 **Degree** | B.Tech – Computer Science & Engineering |
+| 🏫 **Institution** | VIT Bhopal University |
+| 📅 **Year** | First Year (2025–2029) |
+| 💻 **Platforms** | GitHub · LinkedIn · Stack Overflow |
 
-Here are some ideas to get you started:
+## What I hope to learn
+I am a first-year CSE student eager to build a strong foundation in software development — from writing clean code to building real-world web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently exploring
+- Programming fundamentals (Python, CSS, Java Script, HTML)
+- Web development basics
+- Version control with Git and GitHub
+
+## Connect with me
+- 🔗 [LinkedIn](https://www.linkedin.com/in/animesh-singh-6b6330389/)
+- 💼 [GitHub](https://github.com/animeshshymalisingh-glitch)
