@@ -1,4 +1,4 @@
-# Hi, I'm Animesh Shymali Singh 👋
+# Hi, I'm Animesh Singh 👋
 
 | | |
 |---|---|
